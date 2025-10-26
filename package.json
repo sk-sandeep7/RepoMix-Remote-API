@@ -6,7 +6,10 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "docker:build": "docker build -t repomix-remote-api .",
+    "docker:run": "docker run -p 3000:3000 repomix-remote-api",
+    "docker:run-dev": "docker run -p 3000:3000 -e NODE_ENV=development repomix-remote-api"
   },
   "dependencies": {
     "cors": "^2.8.5",
